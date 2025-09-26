@@ -1,0 +1,6 @@
+mistralai
+Pillow
+python-dotenv
+PyMuPDF
+opencv-python
+numpy
