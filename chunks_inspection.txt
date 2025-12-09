@@ -1,0 +1,306 @@
+Document Chunk Inspection Report
+==================================================
+
+Chunk 1:
+  File: Post-Office-Book-vol-01_footnote_enhanced_ocr.md
+  Page: 1
+  Tokens: 77
+  Content: # BANGLADESH POST OFFICE
+
+## POST OFFICE MANUAL
+
+### Volume I
+
+[ LEGISLATIVE ENACTMENTS ]
+
+Reprinted in January, 1978
+
+![img-0.jpeg](img-0.jpeg)
+
+400, 64
+
+PUBLISHED UNDER THE AUTHORITY OF THE DIRECTOR...
+
+Chunk 2:
+  File: Post-Office-Book-vol-01_footnote_enhanced_ocr.md
+  Page: 2.1
+  Tokens: 327
+  Content: 7. Telegraphists (including those employed as carrier attendants).
+
+8. Wireless operators.
+
+9. Telephone inspectors.
+
+10. Line inspectors.
+
+11. Sub-inspectors.
+
+12. Telephone operators.
+
+13. Linemen (...
+
+Chunk 3:
+  File: Post-Office-Book-vol-01_footnote_enhanced_ocr.md
+  Page: 2.2
+  Tokens: 572
+  Content: # Chap. 1] APPOINTMENTS AND PROMOTIONS—GENERAL RULES.
+
+## 1. Inkers.
+
+## 2. Farashes, packers, porters, hamals, machinemen, runners, blisties holding permanent posts substantively on 1st April 1912, s...
+
+Chunk 4:
+  File: Post-Office-Book-vol-01_footnote_enhanced_ocr.md
+  Page: 3.1
+  Tokens: 327
+  Content: 7. Telegraphists (including those employed as carrier attendants).
+
+8. Wireless operators.
+
+9. Telephone inspectors.
+
+10. Line inspectors.
+
+11. Sub-inspectors.
+
+12. Telephone operators.
+
+13. Linemen (...
+
+Chunk 5:
+  File: Post-Office-Book-vol-01_footnote_enhanced_ocr.md
+  Page: 3.2
+  Tokens: 560
+  Content: # Chap. I
+
+## 13
+
+### APPOINTMENTS AND PROMOTIONS—GENERAL RULES.
+
+#### 1. Inkers.
+
+- **Faraethes, packers, porters, hamals, machinemen, runners, haities** holding permanent posts substantively on 1st ...
+
+Chunk 6:
+  File: Post-office-Manual-8_footnote_enhanced_ocr.md
+  Page: 1.2
+  Tokens: 77
+  Content: # BANGLADESH POST OFFICE
+
+## POST OFFICE MANUAL
+
+### Volume VIII
+
+#### POST OFFICE AND RAILWAY MAIL SERVICE SUPERVISING OFFICERS
+
+**FIRST EDITION**
+
+*(Reprinted, 1977)*
+
+![img-0.jpeg](img-0.jpeg)
+
+*Pu...
+
+Chunk 7:
+  File: Post-office-Manual-8_footnote_enhanced_ocr.md
+  Page: 3
+  Tokens: 62
+  Content: BANGLADESH POST OFFICE
+
+POST OFFICE MANUAL
+
+Volume VIII
+
+POST OFFICE AND
+RAILWAY MAIL SERVICE
+SUPERVISING OFFICERS
+
+FIRST EDITION
+
+(Reprinted, 1977)
+
+Published under the Authority of the
+Director-Gene...
+
+Chunk 8:
+  File: Post-office-Manual-8_footnote_enhanced_ocr.md
+  Page: 4
+  Tokens: 417
+  Content: ## NOTICE
+
+The principles underlying the arrangement of the rules in the different volumes of Post Office Manual will be found in the Preface to the Post Office Manual, Volume II.
+
+The rules contained...
+
+Chunk 9:
+  File: Post-Office-Manual-Vol-1_footnote_enhanced_ocr.md
+  Page: 1
+  Tokens: 78
+  Content: # BANGLADESH POST OFFICE POST OFFICE MANUAL
+
+## Volume I
+
+### [LEGISLATIVE ENACTMENTS]
+
+Reprinted in January, 1978
+
+![img-0.jpeg](img-0.jpeg)
+
+### 400, 64
+
+PUBLISHED UNDER THE AUTHORITY OF THE DIRECTO...
+
+Chunk 10:
+  File: Post-Office-Manual-Vol-1_footnote_enhanced_ocr.md
+  Page: 2
+  Tokens: 214
+  Content: # CONTENTS
+
+Chapter Page
+
+1. The Post Office Act, 1898 ..... 1
+2. The Bangladesh Post Office Rules, 1961 ..... 33
+3. The Government Savings Banks Act, 1873 ..... 107
+4. The Post Office Cash Certificat...
+
+Chunk 11:
+  File: Post-Office-Manual-Vol-1_footnote_enhanced_ocr.md
+  Page: 3
+  Tokens: 42
+  Content: # NOTICE
+
+This Volume contains the Acts relating to the Bangladesh Post Office Department and the rules issued under those Acts by the Government. These Acts and Rules must be carefully read by the of...
+
+Chunk 12:
+  File: Post-Office-Manual-Vol-1_footnote_enhanced_ocr.md
+  Page: 4
+  Tokens: 321
+  Content: # THE POST OFFICE MANUAL
+
+## VOL. I. CONTENTS
+
+### THE POST OFFICE ACT, 1898
+
+[ Act No. VI of 1898 ]
+
+(As modified up to 31st August, 1968)
+
+### CHAPTER I
+
+### PRELIMINARY
+
+#### SECTIONS
+
+1. Short tit...
+
+Chunk 13:
+  File: Post-Office-Manual-Vol-1_footnote_enhanced_ocr.md
+  Page: 5.1
+  Tokens: 405
+  Content: # CHAPTER V
+
+## Conditions of Transmission of Postal Articles
+
+Sections
+18. Re-delivery to sender or delivery to another addressee at the request of the sender of postal article in cours of transmissi...
+
+Chunk 14:
+  File: Railway-mail-Services-7_footnote_enhanced_ocr.md
+  Page: 1
+  Tokens: 59
+  Content: # POST OFFICE MANUAL
+
+Volume VII
+
+## [ RAILWAY MAIL SERVICES ]
+
+## FIRST EDITION
+
+Reprinted in
+January, 1978.
+![img-0.jpeg](img-0.jpeg)
+
+Issued under the authority of the
+Director General of Banglades...
+
+Chunk 15:
+  File: Railway-mail-Services-7_footnote_enhanced_ocr.md
+  Page: 2
+  Tokens: 59
+  Content: # POST OFFICE MANUAL
+
+Volume VII
+
+## [ RAILWAY MAIL SERVICES ]
+
+## FIRST EDITION
+
+Reprinted in
+January. 1978.
+![img-0.jpeg](img-0.jpeg)
+
+Issued under the authority of the
+Director General of Banglades...
+
+Chunk 16:
+  File: Railway-mail-Services-7_footnote_enhanced_ocr.md
+  Page: 3
+  Tokens: 24
+  Content: ![img-0.jpeg](img-0.jpeg)
+
+-
+
+![img-1.jpeg](img-1.jpeg)
+
+---
+
+Chunk 17:
+  File: Railway-mail-Services-7_footnote_enhanced_ocr.md
+  Page: 4
+  Tokens: 99
+  Content: NOTICE
+
+The principles underlying the arrangement of the rules in the different volumes of the *Post Office Manual* will be found in the Preface to the *Post Office Manual*, Volume II.
+
+The rules cont...
+
+Chunk 18:
+  File: Railway-mail-Services-7_footnote_enhanced_ocr.md
+  Page: 5
+  Tokens: 207
+  Content: # 1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1....
+
+Chunk 19:
+  File: Summaries-Bank-Rulez_footnote_enhanced_ocr.md
+  Page: 2
+  Tokens: 433
+  Content: # RULES
+
+## FOR THE GUIDANCE OF DEPOSITORS IN POST OFFICE SAVINGS BANKS
+
+## DEFINITIONS
+
+1. For the purposes of these rules-
+
+Deposit means money paid into a Post Office Savings Bank by, or on behalf ...
+
+Chunk 20:
+  File: Summaries-Bank-Rulez_footnote_enhanced_ocr.md
+  Page: 3.1
+  Tokens: 506
+  Content: BUSINESS HOURS
+
+3. Post Office Savings Banks will be open every day, with the exception of Sundays and other Post Office holidays. The hours for the transaction of business are from 9 A.M. to 2 P.M. a...
+
+Chunk 21:
+  File: Summaries-Bank-Rulez_footnote_enhanced_ocr.md
+  Page: 3.2
+  Tokens: 655
+  Content: (3) The fact that an account has been opened on behalf of a minor shall not prevent such minor from opening an account in his own name; nor shall the fact that a married man has an account in his own ...
+
+Chunk 22:
+  File: Summaries-Bank-Rulez_footnote_enhanced_ocr.md
+  Page: 4.1
+  Tokens: 603
+  Content: whose account stands at a branch office, may, however, withdraw money from his account only once a week. By the term "week" is meant the period from Monday to Saturday, both days inclusive. The restri...
+

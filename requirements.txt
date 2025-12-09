@@ -1,6 +1,18 @@
+# Existing OCR dependencies
 mistralai
 Pillow
 python-dotenv
 PyMuPDF
 opencv-python
 numpy
+
+# RAG System dependencies
+openai
+langchain
+langchain-openai
+langchain-community
+chromadb
+faiss-cpu
+tiktoken
+streamlit
+pandas
